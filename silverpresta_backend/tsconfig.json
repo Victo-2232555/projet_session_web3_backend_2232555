@@ -12,7 +12,8 @@
       "@src/*": ["src/*"]
     },
     "useUnknownInCatchVariables": false,
-    "types": ["vitest/globals"]
+    "types": ["vitest/globals", "node", "jest"], // j'ajoute "jest" ici aussi pour les tests
+  
   },
   "ts-node": {
     "swc": true,

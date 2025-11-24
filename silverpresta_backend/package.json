@@ -41,6 +41,7 @@
     "@types/cookie-parser": "^1.4.9",
     "@types/find": "^0.2.4",
     "@types/fs-extra": "^11.0.4",
+    "@types/jest": "^30.0.0",
     "@types/jsonfile": "^6.1.4",
     "@types/module-alias": "^2.0.4",
     "@types/morgan": "^1.9.10",

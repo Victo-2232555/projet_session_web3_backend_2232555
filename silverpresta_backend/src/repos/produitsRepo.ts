@@ -12,8 +12,10 @@ import mongoose from "mongoose";
  * @returns {IProduit | null} - Produit si trouvé
  */
 async function getOne(id: string): Promise<IProduit | null> {
-  return await Produit.findById(id).exec();
+  return await Produit.findById(id);
 }
+
+
 
 /**
  * Extraire tous les produits.
@@ -82,7 +84,7 @@ async function delete_(id: string): Promise<void> {
  */
 //
 function getWithFiltres(filtres: Record<string, any>): Promise<IProduit[]> {
-  return Produit.find(filtres).exec();
+  return Produit.find(filtres);
 }
 
 
